@@ -1,3 +1,4 @@
+```
 ### the following is my hostname.cfg manually created file in the folder- /etc/nagios/conf.d/hostname.cfg#####
 
 
@@ -56,3 +57,4 @@ command_line $USER1$/check_nrpe -H $HOSTADDRESS$ -c $ARG1$
 ##### you must then restart nagios using systemctl restart nagios####
 
 ###check your nagios to see if your client shows up. pending is still okay.######
+```
