@@ -1,3 +1,5 @@
+```
+    
 #!/bin/bash
     1  yum -y install cacti
     2  yum -y install mariadb-server
@@ -27,3 +29,4 @@ flush privileges;" > stuff.sql
    22  sed -i 's/#//g' /etc/cron.d/cacti
    23  vim /etc/php.ini
    24  setenforce 0
+```
