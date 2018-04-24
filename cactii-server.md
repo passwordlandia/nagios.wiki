@@ -1,5 +1,6 @@
 ```    
 #!/bin/bash
+
 yum -y install cacti
 yum -y install mariadb-server
 yum install -y php-process php-gd php
@@ -7,6 +8,7 @@ yum install -y php-process php-gd php
 systemctl enable mariadb
 systemctl enable httpd
 systemctl enable snmpd
+
 systemctl start mariadb
 systemctl start httpd
 systemctl start snmpd
@@ -15,9 +17,10 @@ mysqladmin -u root password
 mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
 
 echo "create database cacti;
-GRANT ALL ON cacti.* TO cacti@localhost IDENTIFIED BY 'cactipass';  # Set this to somthing better than 'cactipass'
+GRANT ALL ON cacti.* TO cacti@localhost IDENTIFIED BY 'cactipass';  
 FLUSH privileges;
-GRANT SELECT ON mysql.time_zone_name TO cacti@localhost;            # Added to fix a timezone issue
+
+GRANT SELECT ON mysql.time_zone_name TO cacti@localhost;           
 flush privileges;" > stuff.sql
 
 mysql -u cacti -p cacti < /usr/share/doc/cacti-1.0.4/cacti.sql
