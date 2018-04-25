@@ -23,7 +23,7 @@ FLUSH privileges;
 GRANT SELECT ON mysql.time_zone_name TO cacti@localhost;           
 flush privileges;" > stuff.sql
 
-mysql -u cacti -p cacti < /usr/share/doc/cacti-1.0.4/cacti.sql
+mysql -u cacti -p cacti < /usr/share/doc/cacti-1.1.37/cacti.sql
 mysql -u root  -p < stuff.sql 
 
 rpm -ql cacti|grep cacti.sql
