@@ -34,5 +34,7 @@ systemctl restart httpd.service
 
 sed -i 's/#//g' /etc/cron.d/cacti
 
+sed -i 's`;date.timezone =`date.timezone = America/Regina`g' /etc/conf.d /etc/php.ini
+
 setenforce 0
 ```
