@@ -36,7 +36,7 @@ mysql -u root  -pc@ctii < stuff.sql
 
   
 #vim /etc/cacti/db.php
-sed -i 's/password = '\''cactiuser'\''/password = '\''c@ctii'\''/g' /etc/cacti/db.php
+sed -i 's/password = '\''admin'\''/password = '\''admin'\''/g' /etc/cacti/db.php
 
 #vim /etc/httpd/conf.d/cacti.conf  
 sed -i 's/Require from localhost/Require all granted/g' /etc/httpd/conf.d/cacti.conf
