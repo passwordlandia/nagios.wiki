@@ -13,7 +13,7 @@ systemctl start mariadb
 systemctl start httpd
 systemctl start snmpd
 
-mysqladmin -u root password
+mysqladmin -u root password c@ctii
 mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
 
 echo "create database cacti;
