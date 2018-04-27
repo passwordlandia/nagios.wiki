@@ -1,5 +1,4 @@
-I was unable to edit my history too easily because I am still trying to make sense of it. I will have an updated version soon. 
-
+```
    #!/bin/bash
 
    apt-get install nagios-nrpe-server
