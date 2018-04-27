@@ -1,6 +1,4 @@
-
-Nagios automated server:
-   
+   ```
     #!/bin/bash
 
     yum -y install nagios
@@ -34,3 +32,4 @@ Nagios automated server:
     systemctl restart nagios
     
     setenforce 0
+```
