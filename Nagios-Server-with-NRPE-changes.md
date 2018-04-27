@@ -1,4 +1,3 @@
-Here is what I have for my Nagios history for my server code.I was unable to complete it on time because I haven't properly tested it, and haven't broken apart my code in the proper order.
 
 Nagios automated server:
    
@@ -30,17 +29,8 @@ Nagios automated server:
     
     systemctl /restart nagios
   
-    grep nagios /var/log/nagios
-    grep nagios /var/log/nagios/nagios.log 
-    tail /var/log/nagios/nagios.log
- 
     /usr/sbin/nagios -v /etc/nagios/nagios.cfg
    
-    systemctl enable nagios
-    systemctl start nagios
+    systemctl restart nagios
+    
     setenforce 0
-   
-    
- 
-
-    
