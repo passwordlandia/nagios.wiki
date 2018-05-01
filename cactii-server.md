@@ -22,7 +22,6 @@ mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -pc@ctii mysql
 echo "create database cacti;
 GRANT ALL ON cacti.* TO cacti@localhost IDENTIFIED BY 'c@ctii';  
 FLUSH privileges;
-
 GRANT SELECT ON mysql.time_zone_name TO cacti@localhost;           
 FLUSH privileges;" > stuff.sql
 
@@ -44,6 +43,7 @@ systemctl start httpd
 sed -i 's/#//g' /etc/cron.d/cacti
 
 cp /etc/php.ini /etc/php.ini.orig
+
 sed -i 's/;date.timezone =/date.timezone = America\/Regina/' /etc/php.ini
 
 setenforce 0
