@@ -44,7 +44,7 @@ sed -i 's/#//g' /etc/cron.d/cacti
 
 cp /etc/php.ini /etc/php.ini.orig
 
-sed -i 's/;date.timezone =/date.timezone = America\/Regina/' /etc/php.ini
+sed -i 's`;date.timezone =`date.timezone = America/Regina`g' /etc/php.ini
 
 setenforce 0
 ```
