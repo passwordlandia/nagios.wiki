@@ -24,7 +24,7 @@ GRANT ALL ON cacti.* TO cacti@localhost IDENTIFIED BY 'c@ctii';
 FLUSH privileges;
 
 GRANT SELECT ON mysql.time_zone_name TO cacti@localhost;           
-flush privileges;" > stuff.sql
+FLUSH privileges;" > stuff.sql
 
 
 mysql -u root  -pc@ctii < stuff.sql 
