@@ -1,0 +1,8 @@
+This page walks you through how to create devices, add graphs and install snmp. 
+
+To create devices post install, there is a spot on the left labeled Devices underneath the Management section. Click on Devices. Then on the top right click on the plus symbol to add a device. Under the Description section it'll be the name of your server, and under Hostname, it is your IP address. Then select your version of SNMP, it's best practices to select version 1. Then click create at the bottom.
+
+To add a graph, you can go to one of two different places: select New Graphs under Create or if you are still in editing mode of the device, click Create Graph for this Host. You can select a graph from one of the templates, or click all of them from the top selection of checkboxes. You can then click create after filling out all the options, then click create again on the next selection. The next thing to do is organize your graph by going to graph trees under the management section, and then click on the add button to create a new graph tree. Select one of the four options from the drop down boxes, manual ordering, alphabetic ordering, numeric ordering, or natural ordering and then customize it as you need. When finished, you click save in the bottom right.
+
+To install SNMP, prior to cacti install you would install it on your server with SSH. Find your server and use the command $apt-get -y install snmp php5-snmp. Or $yum -y install net-snmp. Then the commands $systemctl enable snmpd, $systemctl start snmpd, and yum -y install net-snmp-utils. Restart your cacti server if necessary or setenforce 0, or even restart httpd if necessary. You can test it with the command snmpwalk -v 1 -c public -O e 127.0.0.0. 
+  
