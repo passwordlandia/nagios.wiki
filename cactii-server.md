@@ -35,7 +35,7 @@ sed -i 's/Require host localhost/Require all granted/' /etc/httpd/conf.d/cacti.c
 sed -i 's/Allow from localhost/Allow from all all/' /etc/httpd/conf.d/cacti.conf
 
 sed -i "s/\$database_username = 'cactiuser';/\$database_username = 'cacti';/" /etc/cacti/db.php
-sed -i "s/\$database_password = 'cactipass';/\$database_password = 'c@ctii';/" /etc/cacti/db.php
+sed -i "s/\$database_password = 'cactiuser';/\$database_password = 'c@ctii';/" /etc/cacti/db.php
 
 systemctl restart httpd
 
