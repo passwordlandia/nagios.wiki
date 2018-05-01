@@ -30,8 +30,8 @@ mysql -u root  -pc@ctii < stuff.sql
 rpm -ql cacti|grep cacti.sql
 mysql -u cacti -pc@ctii cacti < /usr/share/doc/cacti-1.1.37/cacti.sql
 
-sed -i 's/Require host localhost/Require all granted/' /etc/httpd/conf.d/cacti.conf
-sed -i 's/Allow from localhost/Allow from all all/' /etc/httpd/conf.d/cacti.conf
+sed -i 's/Require host localhost/Require all granted/g' /etc/httpd/conf.d/cacti.conf
+sed -i 's/Allow from localhost/Allow from all all/g' /etc/httpd/conf.d/cacti.conf
 
 sed -i "s/\$database_username = 'cactiuser';/\$database_username = 'cacti';/" /etc/cacti/db.php
 sed -i "s/\$database_password = 'cactiuser';/\$database_password = 'c@ctii';/" /etc/cacti/db.php
