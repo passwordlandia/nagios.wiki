@@ -23,7 +23,9 @@ and by using the command in Centos- $rpm-qa if you are on a nonadministrative le
 
 5) What is a package repository and who is allowed to create one?
 
-
+Package repositories are created by Linux distributors, and they are software repositories that work hand in hand with their chosen package management systems. It usually points to one or more well-known web or FTP servers that are under the distributors control. They contain packages that address the release, components, architecture, security fixes, and individual packages that help with new releases and updates and allow them to go more smoothly. Once a distributor adds anything into those just mentioned, they come out with an update to that category and implement it when and where needed, based on the release to devices, or systems or the roll-out plan.
 
 6) What file do you edit to add a repository on Centos?  On Ubuntu?
-
+I'm not sure but the command 
+Centos- yum- /etc/yum.conf.
+Ubuntu- apt- /etc/apt/sources.list
