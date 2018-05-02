@@ -33,6 +33,11 @@ I would imagine my dependencies are something along the lines of NRPE on this se
 Here is what my diagram looks like.
 
 -------Nagios-server--------
+
+
+
+
+
         ||||||||
          |||||
       ||||||||||||
