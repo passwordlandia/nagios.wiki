@@ -32,7 +32,7 @@ I would imagine my dependencies are something along the lines of NRPE on this se
 
 Here is what my diagram looks like.
 
--------Nagios-server--------
+-------Nagios-server (server in charge/parent)--------
 
 
 
@@ -46,6 +46,6 @@ Here is what my diagram looks like.
          ||||||
           ||||
            ||
--------NRPE Client----------
+-------NRPE Client (dependent on nagios server/child)----------
 
 In this case, the client is dependent on the server for functionality. NRPE needs the Nagios Server running so that it can work properly.
