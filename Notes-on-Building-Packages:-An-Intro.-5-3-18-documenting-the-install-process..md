@@ -78,3 +78,5 @@ and we put a hellworld.sh script into the sources directory
 the one we put on the rpmbuild not build directory was part of configuring the build server.
 
 We need a way to distribute our code.
+
+For these instructions go here next: https://github.com/passwordlandia/nagios/wiki/Notes-on-Building-Packages:-An-Intro.-5-3-18-documenting-the-install-process.-Part-2
