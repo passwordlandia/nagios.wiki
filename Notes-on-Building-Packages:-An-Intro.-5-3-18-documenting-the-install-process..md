@@ -1,5 +1,3 @@
-No class next Thursday for faculty development day, I will be working in the cisco lab as necessary.
-
 We have a build server and a seperate repository, because you want to strip it down for effeciency, and security, you should never have GCC installed on a production server and all of the fun packages. You use a stripped down image to share out your repositories, so it doesn't have any developed libraries on it, simply for security reasons.
 
 When creating a build server, you click on Centos 7, and where it says standard persistant disk you would change it from 10 to 50, and don't allow http or https
