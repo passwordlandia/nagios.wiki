@@ -65,8 +65,6 @@ then install
 
 yum -y install ./helloworld-0.1-1.el7.centos.x86_64.rpm
 
-cd rpmbuild/x86_64/ 
-
 you can check the message by cd .. to root, and sudo su-ing 
 
 If you want to remove then do yum remove -y hellworld
