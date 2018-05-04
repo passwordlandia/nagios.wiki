@@ -1,3 +1,4 @@
+'''
 #!/bin/bash
 
 yum -y install cacti
@@ -48,3 +49,4 @@ setenforce 0
 apt-install -y wget
 
 wget https://raw.githubusercontent.com/passwordlandia/nagios/master/snmp.sh
+'''
