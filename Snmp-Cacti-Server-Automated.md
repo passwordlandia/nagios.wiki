@@ -45,9 +45,6 @@ sed -i 's/;date.timezone =/date.timezone = America\/Regina/' /etc/php.ini
 
 setenforce 0
 
-yum -y install net-snmp
+apt-install -y wget
 
-systemctl enable snmpd
-systemctl start snmpd
-
-yum -y install net-snmp-utils
+wget https://raw.githubusercontent.com/passwordlandia/nagios/master/snmp.sh
