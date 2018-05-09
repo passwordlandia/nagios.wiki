@@ -36,11 +36,12 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.####
  
 What is the purpose of each of the directories listed below:
  
-BUILD:
+BUILD: When packages are built, various %buildroot directories are created here. This is useful for investigating a failed build if the logs output do not provide enough information.
 
-RPMS:
+RPMS: Binary RPMs are created here, in subdirectories for different architectures, for example in subdirectories x86_64 and noarch.
 
-SOURCES:
+SOURCES: Here, the packager puts compressed source code archives and patches. The rpmbuild command looks for them here.
 
-SPECS:
-`-- SRPMS
+SPECS: The packager puts SPEC files here.
+
+SRPMS: When rpmbuild is used to build an SRPM instead of a binary RPM, the resulting SRPM is created here.
