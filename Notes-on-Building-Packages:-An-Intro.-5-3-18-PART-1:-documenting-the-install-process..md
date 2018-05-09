@@ -79,4 +79,4 @@ the one we put on the rpmbuild not build directory was part of configuring the b
 
 We need a way to distribute our code.
 
-For these instructions go here next: https://github.com/passwordlandia/nagios/wiki/Notes-on-Building-Packages:-An-Intro.-5-3-18-documenting-the-install-process.-Part-2
+For these instructions go here next: https://github.com/passwordlandia/nagios/wiki/Notes-on-Building-Packages:-An-Intro.-5-3-18-documenting-the-install-process.-PART-2:-Creating-Automation-&-A-Repository-Client
