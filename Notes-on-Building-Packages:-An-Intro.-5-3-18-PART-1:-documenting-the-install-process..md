@@ -23,6 +23,8 @@ cd.. out of nagios core, and yum -y install wget, and then wget https://github.c
 
 when you pull it with the cmd. tar down it's called helloworld-0.1.tar.gz and then mv helloworld-0.1.tar.gz\?raw\=true helloworld-0.1.tar.gz
 
+the way to create a tar file use tar -cvfz "your file" location etc. for instance tar-cvzf startup.tar.gz startup.sh
+
 These files are packaged together and to get at them and unpackage them we use tar xvzf helloworld-0.1.tar.gz
 
 To view this you can cd helloworld-0.1, and then vim hello.c
