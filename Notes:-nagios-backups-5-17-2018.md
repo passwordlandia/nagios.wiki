@@ -36,6 +36,17 @@ There are two restrictions, however, which make this method impractical, or at l
 24.3. Continuous Archiving and Point-in-Time Recovery (PITR) 
 
 Logs record every change made to every database. You can replay the logs to get the db config back to the way it was.
-It is a combined file system backup and a replay from the logs to bring it up and running.
+It is a combined file system backup and a replay from the logs to bring it up and running. It is good for large server environments but you should still do a data dump once a week. You can archive the WAL files and replay them back.
 
-#####MULTIPLE BACKUPS IS A REALLY GOOD IDEA, THERE IS NO ONE WAY TO DO THIS AND BEST PRACTICES IS TO DO THIS MULTIPLE WAYS BECAUSE #####
+Think of A: how long will this take, B: how long will it take for my server to be up and running, and C: have multiple servers running as backups ideally.
+
+Look up standalone hot backups and it shows you how to make one and limitations etc.
+
+READ THE WHOLE CHAPTER AND STOP AT CHAPTER 25, 
+
+#####MULTIPLE BACKUPS IS A REALLY GOOD IDEA, THERE IS NO ONE WAY TO DO THIS AND BEST PRACTICES IS TO DO THIS MULTIPLE WAYS BECAUSE IF A BACKUP FILE IS BAD, YOU CAN HAVE OTHER WAYS TO RESTORE. #####
+
+If arguing for a multiple backup environment argue the critical nature of it. then argue about backing it up to tape, so if the worst happens and we have to back up by tape, we need an onsite backup so it takes an hour instead of 2 weeks. Also if you can have 2 onsite backups awesome. Have an onsite backup, and offsite backup and periodically test and make sure your backups work. It can be a cron reminder. If using the Continuous Archiving and PITR your backup server will be 
+typically be the same size.
+
+One really good way to check your backups is to install your backups on your testserver. The postgres server holds all of our data, nfs servers holds all of our files, cacti and nagios, is a web platform to see monitoring and trending. 
