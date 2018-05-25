@@ -25,7 +25,8 @@ we can quit when we are ready. What the stress -c8 does is put a stress on the e
 
 For say checking a service like apache we could issue a command that tests to see if the service is running within our server. For instance command, you can type the status command, for instance in apache it is systemctl status httpd, then you would | it and grep, and then what you are searching for. Be specific. for instance active (running) so now we need to create a set variable to monitor if apache is running. We need to grep it because if we don't the variable would contain all the results of our command, v/s the full line of what we need. So if we do systemctl status httpd | grep "active (running)" we will get the line we want but if we just issue the command we will get the full status and what it runs on etc.
 
-! -z stands for 
+**! -z stands for only if it exists as a service as true -z alone is if it's untrue .**
+**Then GITCLONE and TEST ON YOUR LDAP SERVER.**
 
 
 yum list installed >> yum_installed shows you what was installed, how it was installed and the date. And if you want to install this on a minimalist build you could install it to yum_installed. The nice thing about this is that if it's already installed it will move on to the next install.
