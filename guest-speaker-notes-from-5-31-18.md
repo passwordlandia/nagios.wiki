@@ -1,3 +1,4 @@
+```
 GUEST SPEAKER FATHER OF A STUDENT: 
 NAME: Graham Vaughn
 JOB TITLE:Network Engineer
@@ -36,3 +37,4 @@ The commit lines are important and you begin to see what was changed, and how it
 When you first start off, there's a bit of a learning curve, then they will get a feel for who you are and what you know, and they will allow you to kind of learn along with your level of skill. If you are a hard worker and go after what you want, don't give up, because for the most part, that's what gets you ahead in life. Technology is incremental, and should continue as a trend. It doesn't happen overnight, but rather it happens over time. For him it took a while to get foundation class skills, and then push that. You get it from training, and then you learn more on the job, and keep learning in order to get an idea of how the whole picture works. But starts with the foundation classes. 
 
 Even if you have got a BA get out there and work a bit b/c it will give you time to absorb what you have learned from the books and from the bits and pieces etc. It's in the real world, it doesn't just sort of happen, the idea that you learn how to fix things, you get there and fix it, you eventually figure it out. That's completely different than when a powerpoint is there where you will learn it, and it's there, but the problem is that companies don't want you to learn it on their time anymore. You have to be a self learner. But just get out there, and find out if you even like the field. Get your foot in the door, even as an admin assistant. Get in the IT field somehow. Just because you go through the process, doesn't guarantee a job, get out there.
+```
